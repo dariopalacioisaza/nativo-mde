@@ -1,0 +1,23 @@
+Foto A cc0_342125051_622961489.jpg
+  A fondo_pelaje_flanco (claro)      #F5ECD8
+  A fondo_pelaje_flanco (mediana)    #BFA88E
+  A fondo_pelaje_flanco (tono medio-claro, q50-85%) #DBCDB2
+  A dorso_fondo (q50-85%)            #EADEC6
+  A roseta_flanco (oscuro)           #6F533B
+  A cabeza_frente (mediana)          #D1BEA1
+  A cabeza_franjas (oscuro)          #917D63
+  A cuello_pecho_claro               #EFE6D5
+  A cola_anillo_oscuro               #483626
+  A cola_fondo_claro                 #EDDEC2
+  A cola_fondo_mediana               #93755A
+  A cola_fondo (q50-85%)             #C3A886
+  A nariz                            #CFA47F
+  A oreja_interior                   #C9A883
+  A pata_trasera_clara               #F4EDDE
+Foto B (verificación) cc0_342125051_622961360.jpg
+  B fondo_pelaje_flanco (claro)      #F4E9D3
+  B fondo_pelaje_flanco (tono medio-claro, q50-85%) #D7C2A2
+  B roseta_flanco (oscuro)           #72553C
+  B cola_anillo_oscuro               #32261A
+  B cola_fondo_claro                 #C8AF8F
+  B cola_fondo (q50-85%)             #8D6F53

@@ -1,0 +1,42 @@
+## v1
+Dominantes (k-means, sin fondo): #707B44 19%, #4F5C2F 17%, #44719B 13%, #989E64 13%, #234A6C 12%, #283428 11%, #0B1314 11%, #B3C5C1 4%
+Cobertura del ave: 15.5% del lienzo; fondo medio #FFFFFF
+- diadema turquesa: mediana #57A0C2 (sombra #0A151B, luz #95DAEC)
+- violeta nuca corona: mediana #5457B0 (sombra #323987, luz #787ACD)
+- corona/antifaz negro: mediana #131413 (sombra #040505, luz #685F51)
+- iris: mediana #5C140C (sombra #090302, luz #A44035)
+- pecho/cuerpo verde: mediana #848C45 (sombra #4A5A28, luz #ABB168)
+- ala verde: mediana #506835 (sombra #2D451E, luz #6D8555)
+- ala azul (borde): mediana #3A653F (sombra #183128, luz #477E97)
+- cola azul: mediana #2C5977 (sombra #0C2130, luz #5C85A2)
+- raqueta: mediana #2F5985 (sombra #153353, luz #547CA5)
+- rama: mediana #384032 (sombra #121710, luz #928E81)
+- pico: mediana #404447 (sombra #121617, luz #95999D)
+## v2
+Dominantes (k-means, sin fondo): #697F39 22%, #919C55 19%, #43592F 15%, #659EA4 11%, #25321D 10%, #0A0F08 10%, #4A7078 9%, #C5CEC5 4%
+Cobertura del ave: 14.5% del lienzo; fondo medio #FFFFFF
+- diadema turquesa: mediana #72C9DB (sombra #0E242E, luz #C3F0F5)
+- violeta nuca corona: mediana #4F518B (sombra #2C3153, luz #7586BC)
+- corona/antifaz negro: mediana #090A08 (sombra #010201, luz #4E4C3E)
+- iris: mediana #1D0F0B (sombra #030101, luz #6A5651)
+- pecho/cuerpo verde: mediana #8E9643 (sombra #667327, luz #A9AE5C)
+- ala verde: mediana #517932 (sombra #254918, luz #72944C)
+- cola verde: mediana #587D5C (sombra #1A321D, luz #79A086)
+- cola azul (punta): mediana #468D9B (sombra #23515C, luz #70AEB2)
+- raqueta: mediana #549196 (sombra #354F64, luz #80B1AC)
+- rama: mediana #46422B (sombra #151209, luz #A79A87)
+- pico: mediana #3C3D3E (sombra #0C0E0E, luz #919294)
+## v3
+Dominantes (k-means, sin fondo): #808F40 18%, #58722E 18%, #324327 15%, #0D130A 14%, #98A56B 12%, #53736D 10%, #5299AE 9%, #C3D4CD 4%
+Cobertura del ave: 14.6% del lienzo; fondo medio #FFFFFF
+- diadema turquesa: mediana #72CEDF (sombra #0F232E, luz #C4F6FA)
+- violeta nuca corona: mediana #484C8A (sombra #262950, luz #6B7DBA)
+- corona/antifaz negro: mediana #080707 (sombra #010101, luz #54473B)
+- iris: mediana #2F0908 (sombra #060101, luz #724948)
+- pecho/cuerpo verde: mediana #8A933D (sombra #636E1F, luz #A5AB56)
+- ala verde: mediana #507A2E (sombra #204414, luz #72954B)
+- cola verde: mediana #577E5B (sombra #152D19, luz #79A387)
+- cola azul (punta): mediana #42909F (sombra #1E4C58, luz #6FB1B8)
+- raqueta: mediana #519398 (sombra #314D63, luz #7EB2AE)
+- rama: mediana #423F28 (sombra #110D06, luz #A89C89)
+- pico: mediana #373839 (sombra #0A0B0B, luz #919395)
