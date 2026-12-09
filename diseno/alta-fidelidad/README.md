@@ -1,6 +1,4 @@
-# Landing Nativo MDE · alta fidelidad (v2 de textos, sin publicar)
-
-> **Textos v2 (2026-12-09):** la copia se reescribió con el nuevo posicionamiento («posicionar la ciudad y anclar sus símbolos naturales»; ya no «proyecto de ilustración» ni «todo CC0»). El antes/después, sección por sección, y las decisiones abiertas están en [`../textos/borrador-posicionamiento-v2.md`](../textos/borrador-posicionamiento-v2.md). La v1 de textos (todo CC0) quedó reemplazada.
+# Landing Nativo MDE · alta fidelidad (v1, sin publicar)
 
 Prototipo estático (HTML + CSS + JS, sin frameworks ni dependencias externas) de la landing de Nativo MDE.
 Mismas 8 secciones y reglas de contenido que los wireframes (`../nativo-mde-wireframes/`, intactos).
@@ -39,9 +37,8 @@ y las postales impresas. La landing las continúa: **lámina de guía de campo +
 - **Ficha:** en escritorio, panel lateral acoplado junto al mapa que se desliza al elegir; en móvil, hoja inferior
   (arrastrable con puntero hacia abajo para cerrar, fondo atenuado, foco atrapado, Esc cierra y devuelve el foco al marcador).
 - **Galería:** tarjetas con filtro por estado; las mismas fichas se abren desde aquí; tarjeta "Próxima especie" con CTA "Sugerir una especie" → contacto.
-- **Derechos (antes «CC0»):** tres tarjetas en lenguaje llano (Protegido: el núcleo · Libre: el relato · Cómo usar el relato). El relato tiene licencia **CC BY 4.0**: quien lo use cita a Nativo MDE.
-  El recuadro de decisión y la nota interna sobre las postales impresas se quitaron el 2026-12-09 (decisiones de Darío). El único enlace externo de la sección es el texto de CC BY 4.0 de Creative Commons.
-  Se mantiene el aviso en llano de que no es asesoría legal.
+- **CC0:** tres puntos en lenguaje llano ("Puedes usarla y copiarla / modificarla / usarla comercialmente") + un único enlace externo al texto legal
+  de Creative Commons (CC0 1.0).
 - **Formulario:** validación en línea (nombre, correo, mensaje; `aria-invalid`, mensajes con `role=alert`, foco al primer error).
 
 ## Qué es simulado o ilustrativo (importante)
@@ -54,15 +51,14 @@ y las postales impresas. La landing las continúa: **lámina de guía de campo +
 - **Tigrilla lanuda andina:** nunca como punto. Solo una **zona generalizada** rayada sobre los municipios del sur
   (cerros de Envigado, Sabaneta, Caldas e Itagüí, según la ficha validada), con aviso de especie amenazada.
 - **Números de pieza:** siempre "N.º [—]". No hay cifras inventadas; los datos de las fichas son los textos aprobados del reverso de las postales.
-  Los contadores del hero (10 municipios, 3 especies en el mapa, 2 símbolos creados, «Fichas abiertas») salen de los propios datos del prototipo.
+  Los contadores del hero (10 municipios, 3 especies en el mapa, 2 piezas creadas, licencia CC0) salen de los propios datos del prototipo.
 - Estados "En preparación" y "Próxima" y el filtrado son maquetas de comportamiento.
 
 ## Supuestos a confirmar
-1. Que las dos postales impresas sirvan como imagen pública (derechos propios del proyecto; recuerda la nota de la guía de estilo sobre el arte generado con IA y el estado de su derecho de autor).
+1. Que las dos postales impresas sirvan como imagen pública (derechos propios del proyecto; recuerda la nota de la guía de estilo sobre el arte generado con IA y el estado de su derecho de autor / CC0).
 2. Que el correo del reverso sea el de contacto público.
 3. Que la tigrilla quede como "En preparación" y sin imagen hasta que haya ilustración aprobada.
-4. Que el texto de derechos (sección 07 y notas de las fichas) se revise legalmente antes de publicar. La licencia del relato ya está decidida: CC BY 4.0.
-5. Que el texto opcional que nombra los estereotipos (ver el borrador) quede fuera salvo que Darío lo pida: no aparece en la landing.
+4. Que el texto de la nota legal CC0 se revise antes de publicar.
 
 ## Estructura y reconstrucción
 ```

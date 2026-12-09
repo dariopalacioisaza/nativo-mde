@@ -317,7 +317,7 @@ h3{font-weight:600;font-size:22px;line-height:1.2}
 
 /* pie */
 .pie{background:var(--forest);color:#DCE5D4;padding:64px 0 28px}
-.pie__in{display:grid;grid-template-columns:1.3fr 1fr 1.3fr;gap:40px;align-items:start}
+.pie__in{display:grid;grid-template-columns:1.4fr 1.2fr 1fr;gap:40px;align-items:start}
 .pie .marca{color:var(--paper)}
 .pie .marca__m{color:var(--gold);border-color:var(--gold)}
 .pie__marca p{margin-top:14px;max-width:24em;font-size:15.5px}
@@ -436,6 +436,3 @@ h3{font-weight:600;font-size:22px;line-height:1.2}
   .ficha__nombre{font-size:24px}
 }
 .contacto__mail a{display:inline-flex;align-items:center;min-height:44px}
-
-.legal a{margin-right:4px}
-h1,h2{text-wrap:balance}

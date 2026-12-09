@@ -10,17 +10,24 @@
   "ilustracion": "/especies/titiribi-frente.webp",
   "ilustracionAlt": "Frente de la postal del titiribí pechirrojo: el macho rojo sobre una rama, con la ciudad al fondo.",
   "leyendaIlustracion": "Postal impresa, frente",
+  "medallon": "/especies/titiribi-medallon.jpg",
   "reverso": "/especies/titiribi-reverso.webp",
   "reversoAlt": "Reverso de la postal del titiribí pechirrojo, con la ubicación y tres datos.",
-  "color": "#C12716",
-  "licenciaNota": "Esta ilustración se publica con licencia CC0: puedes usarla, copiarla, modificarla e incluso usarla comercialmente, sin pedir permiso ni atribuir.",
+  "color": "#2E6B3D",
+  "licenciaNota": "Derechos: el nombre y la ilustración de este símbolo son de Nativo MDE; si quieres usarlos, escríbenos. El texto de esta ficha tiene licencia CC BY 4.0: si lo usas, cita a Nativo MDE.",
+  "audio": {
+    "archivo": "/sonidos/titiribi-pyrocephalus-rubinus-carus-cc0.m4a",
+    "credito": "Audio: Diego Carús, vía iNaturalist, CC0 1.0",
+    "fuente": "https://www.inaturalist.org/observations/60768391",
+    "nota": "Grabación de Buenos Aires, Argentina (19 sep 2020); el canto puede variar por región."
+  },
   "mapa": {
     "tipo": "puntos",
     "aviso": "Cada punto es el centro de una zona de unos 5 km, armada con registros públicos de GBIF (7 de diciembre de 2026) y redondeada. No es el sitio exacto de un ave.",
     "fuente": "GBIF",
     "cita": "GBIF.org, consulta del 7 de diciembre de 2026. Celdas de 0,05° que tocan los diez municipios. Pyrocephalus rubinus, taxonKey 2483647. El punto publicado es el centro de la celda. https://www.gbif.org/species/2483647",
     "puntos": [
-      { "lat": 6.275, "lng": -75.575, "municipio": "Medellín" },
+      { "lat": 6.275, "lng": -75.575, "municipio": "Medellín", "destacado": true },
       { "lat": 6.225, "lng": -75.575, "municipio": "Medellín" },
       { "lat": 6.175, "lng": -75.625, "municipio": "Itagüí" },
       { "lat": 6.325, "lng": -75.525, "municipio": "Copacabana" },

@@ -1,6 +1,6 @@
 # Nativo MDE
 
-Página pública del proyecto de Darío Palacio: símbolos naturales ilustrados de Medellín y el valle de Aburrá, con licencia CC0.
+Página pública del proyecto de Darío Palacio: posicionamos a Medellín y el Valle de Aburrá a través de sus símbolos naturales. Identidad e ilustraciones protegidas (Nativo MDE); fichas y relatos con licencia CC BY 4.0.
 
 La página es un sitio estático (Vite). Explica el proyecto, muestra las piezas y marca en un mapa de los diez municipios cada especie que entra. Sumar una especie es agregar un archivo de datos, no rehacer el diseño.
 
@@ -31,11 +31,12 @@ Enlaces directos a una ficha: `?ficha=barranquero`, `?ficha=titiribi`, `?ficha=t
 3. Pon `pieza` con el número de orden (1, 2, 3…). La galería y el mapa se ordenan solos.
 4. `estado` es `creado` o `en preparación`.
 5. Escribe `descripcion` solo con datos que ya estén en la ficha científica. No inventes medidas, lugares ni abundancia.
-6. Guarda la ilustración en `public/especies/` (webp) y apunta `ilustracion` a esa ruta, por ejemplo `/especies/mi-especie.webp`. Si hay reverso, llena `reverso`. Si no hay, borra esas dos claves.
-7. Elige el mapa:
+6. Guarda la ilustración en `public/especies/` (webp) y apunta `ilustracion` a esa ruta, por ejemplo `/especies/mi-especie.webp`. Si tiene medallón circular para el mapa, añade `medallon`. Si hay reverso, llena `reverso`; si no, borra esa clave.
+7. Si cuenta con grabación de canto, agrégala en `public/sonidos/` y completa el objeto `audio` con `archivo`, `credito` (respetando CC BY 4.0 o CC0 según la fuente), `fuente` y `nota`.
+8. Elige el mapa:
    - **Puntos**, para una especie común: `"tipo": "puntos"` y unos pocos centros de zona, ya redondeados. No pegues la coordenada exacta de un individuo.
    - **Zona**, si la especie está amenazada o su ubicación es sensible: `"tipo": "zona"`, `"sensible": true` y un polígono amplio. La página la dibuja rayada y **no pone un pin**. Si alguien deja puntos en una especie sensible, el mapa no los dibuja.
-8. No hace falta tocar `index.html`, el mapa ni los estilos. Al recargar, la especie aparece en la galería, en los botones del mapa y, si tiene geometría, sobre el valle.
+9. No hace falta tocar `index.html`, el mapa ni los estilos. Al recargar, la especie aparece en la galería, en los botones del mapa y, si tiene geometría, sobre el Valle de Aburrá.
 
 El hueco «Próxima especie» se queda en la página. No es un archivo de datos.
 
@@ -54,10 +55,17 @@ El hueco «Próxima especie» se queda en la página. No es un archivo de datos.
   "ilustracion": "/especies/barranquero-frente.webp",
   "ilustracionAlt": "Texto alternativo de la imagen.",
   "leyendaIlustracion": "Postal impresa, frente",
+  "medallon": "/especies/barranquero-medallon.jpg",
   "reverso": "/especies/barranquero-reverso.webp",
   "reversoAlt": "Texto alternativo del reverso.",
-  "color": "#4A6B2A",
-  "licenciaNota": "Texto CC0 en llano.",
+  "color": "#2E6B3D",
+  "licenciaNota": "Derechos: el nombre y la ilustración de este símbolo son de Nativo MDE; si quieres usarlos, escríbenos. El texto de esta ficha tiene licencia CC BY 4.0: si lo usas, cita a Nativo MDE.",
+  "audio": {
+    "archivo": "/sonidos/barranquero-momotus-aequatorialis-andriollo-ccby.wav",
+    "credito": "Audio: Tommy Andriollo, vía iNaturalist, CC BY 4.0",
+    "fuente": "https://www.inaturalist.org/observations/186691453",
+    "nota": "Origen y fecha de la grabación."
+  },
   "sensible": false,
   "mapa": {
     "tipo": "puntos",
@@ -103,10 +111,19 @@ La tigrilla lanuda andina (*Leopardus pardinoides*) está amenazada: en Colombia
 - No hay en esos papeles una lista de sitios locales del barranquero. Por eso sus puntos salen solo de GBIF, agrupados.
 - De la tigrilla no se publican coordenadas. La mancha es un área gruesa dibujada sobre los límites municipales, no sobre un registro.
 
+## Sonidos y muestras
+
+- Grabaciones de canto en `public/sonidos/`:
+  - Barranquero andino: Tommy Andriollo, vía iNaturalist, licencia **CC BY 4.0**.
+  - Titiribí pechirrojo: Diego Carús, vía iNaturalist, licencia **CC0 1.0**.
+- Muestras visuales del símbolo del barranquero en otros soportes (estampita, adorno, llavero, vaso y vajilla) en `public/mockups/`.
+
 ## Contacto
 
 No hay formulario. El correo `nativomde@atomika.co` es un enlace `mailto`: esta página no recoge ni envía datos.
 
-## Licencia
+## Derechos y licencias
 
-Las ilustraciones del proyecto son CC0, como se explica en la página. El código de este sitio se puede reutilizar (MIT). Las fuentes (Fraunces, Inter, Oswald, Cormorant Garamond) van con la licencia SIL Open Font License. Los límites y el mapa base son de OpenStreetMap (ODbL).
+- **Núcleo protegido (Nativo MDE):** la identidad visual, los nombres y el diseño de las ilustraciones. Para copiarlos, modificarlos o usarlos con fines comerciales es necesario escribir a `nativomde@atomika.co`.
+- **Relato y fichas (CC BY 4.0):** los textos de las fichas y datos pueden copiarse, adaptarse y usarse citando a Nativo MDE.
+- **Código y terceros:** el código de este sitio se puede reutilizar (MIT). Las fuentes (Fraunces, Inter, Oswald, Cormorant Garamond) van con licencia SIL Open Font License. Los límites municipales y el mapa base son de OpenStreetMap (ODbL). Los audios conservan su respectiva licencia (CC BY 4.0 o CC0 1.0) indicada en cada ficha.
