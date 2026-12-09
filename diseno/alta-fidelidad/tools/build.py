@@ -41,7 +41,7 @@ datos["proxima"] = {"nombre": "Próxima especie", "cientifico": "Aún no activad
                     "pieza": "N.º [—]", "producto": "Postal 10 × 15 cm (prevista)", "img": None,
                     "alt": "Espacio reservado para la próxima especie",
                     "ubicacion": "Todavía no hay una especie elegida. Cuando se active, aparecerá aquí y en el mapa, con su ficha completa.",
-                    "datos": [], "nota": "Cuando exista, su ilustración también será CC0."}
+                    "datos": [], "nota": "Cuando exista, su símbolo tendrá el mismo trato de derechos que los demás: ilustración protegida, ficha de uso libre."}
 
 out = (tpl.replace("{{MAP_D}}", d_svg).replace("{{MAP_M}}", m_svg)
           .replace("{{GALERIA}}", "\n".join("      " + c for c in cards))

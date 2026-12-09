@@ -9,3 +9,6 @@ Qué es simulado aquí y NO se debe copiar tal cual: el mapa es esquemático (el
 Capturas: `landing-desktop.png`, `landing-movil.png`, `ficha-desktop.png`, `ficha-movil.png`. Para verla, abre `alta-fidelidad/index.html` en el navegador.
 
 `wireframes/` son los wireframes v1 en baja fidelidad (desktop y móvil) de Prototipos IM: el orden de las 8 secciones y la ficha abierta. Abre `wireframes/index.html` o mira los PNG.
+
+
+`textos/borrador-posicionamiento-v2.md` es el borrador de textos con el nuevo posicionamiento (posicionar a Medellín y anclar sus símbolos naturales): antes y después de cada sección, y las decisiones abiertas (licencia del relato CC BY 4.0 vs CC0, conflicto con la nota CC0 de las postales impresas, revisión legal). Ambas maquetas (`alta-fidelidad/` y `wireframes/`) ya usan esos textos; las capturas PNG se regeneraron. Nada de esto está publicado.

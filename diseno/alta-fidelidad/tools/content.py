@@ -10,7 +10,7 @@ ESPECIES = {
     "datos": ["Mide de 46 a 48 cm; tiene el vientre verde y una mancha negra en el centro del pecho.",
               "Su cola larga termina en dos raquetas y la mueve como un péndulo.",
               "No arma nido de palitos: excava un túnel en un barranco, de ahí su nombre."],
-    "nota": "Esta ilustración es CC0: puedes usarla, copiarla y modificarla, incluso con fines comerciales, sin pedir permiso ni atribuir.",
+    "nota": "Derechos: el nombre y la ilustración de este símbolo son de Nativo MDE; si quieres usarlos, escríbenos. El texto de esta ficha es de uso libre [licencia por decidir · DECISIÓN DE DARÍO].",
   },
   "titiribi": {
     "nombre": "Titiribí pechirrojo", "cientifico": "Pyrocephalus rubinus",
@@ -22,7 +22,7 @@ ESPECIES = {
     "datos": ["Mide 13 a 14 cm; solo el macho es rojo, la hembra es gris parda con el vientre durazno.",
               "Sale de una rama baja a atrapar insectos en el aire y vuelve, moviendo la cola.",
               "Pyrocephalus significa «cabeza de fuego»; el macho canta en vuelo, incluso antes del amanecer."],
-    "nota": "Esta ilustración es CC0: puedes usarla, copiarla y modificarla, incluso con fines comerciales, sin pedir permiso ni atribuir.",
+    "nota": "Derechos: el nombre y la ilustración de este símbolo son de Nativo MDE; si quieres usarlos, escríbenos. El texto de esta ficha es de uso libre [licencia por decidir · DECISIÓN DE DARÍO].",
   },
   "tigrilla": {
     "nombre": "Tigrilla lanuda andina", "cientifico": "Leopardus pardinoides",
@@ -33,7 +33,7 @@ ESPECIES = {
     "ubicacion": "Vive en bosques de niebla andinos, sobre todo entre 2.000 y 3.000 m. En el valle de Aburrá se ha captado con cámaras en los cerros de Envigado, Sabaneta, Caldas e Itagüí.",
     "datos": ["Vive sola y caza de noche pequeños mamíferos, aves y reptiles; también trepa árboles."],
     "aviso": "Es una especie amenazada: por eso en el mapa aparece solo como zona generalizada, nunca con un punto exacto.",
-    "nota": "Cuando la pieza esté lista, su ilustración será CC0, igual que las demás.",
+    "nota": "Cuando la pieza esté lista, su ilustración tendrá los mismos derechos que las demás: protegida, con una ficha de uso libre [licencia por decidir · DECISIÓN DE DARÍO].",
   },
 }
 PROXIMA = {"nombre": "Próxima especie", "estado": "proxima", "estado_txt": "Por activar"}
