@@ -39,9 +39,9 @@ y las postales impresas. La landing las continúa: **lámina de guía de campo +
 - **Ficha:** en escritorio, panel lateral acoplado junto al mapa que se desliza al elegir; en móvil, hoja inferior
   (arrastrable con puntero hacia abajo para cerrar, fondo atenuado, foco atrapado, Esc cierra y devuelve el foco al marcador).
 - **Galería:** tarjetas con filtro por estado; las mismas fichas se abren desde aquí; tarjeta "Próxima especie" con CTA "Sugerir una especie" → contacto.
-- **Derechos (antes «CC0»):** tres tarjetas en lenguaje llano (Protegido: el núcleo · Libre: el relato · Cómo usar el relato), un recuadro
-  **[DECISIÓN DE DARÍO]** con dos opciones de licencia para el relato (CC BY 4.0 vs CC0, con su contrapartida), una nota interna sobre el choque con las postales
-  impresas (marcada «no va en la web pública») y enlaces externos a los textos de CC BY 4.0 y CC0 1.0. Es un borrador en llano, no asesoría legal.
+- **Derechos (antes «CC0»):** tres tarjetas en lenguaje llano (Protegido: el núcleo · Libre: el relato · Cómo usar el relato). El relato tiene licencia **CC BY 4.0**: quien lo use cita a Nativo MDE.
+  El recuadro de decisión y la nota interna sobre las postales impresas se quitaron el 2026-12-09 (decisiones de Darío). El único enlace externo de la sección es el texto de CC BY 4.0 de Creative Commons.
+  Se mantiene el aviso en llano de que no es asesoría legal.
 - **Formulario:** validación en línea (nombre, correo, mensaje; `aria-invalid`, mensajes con `role=alert`, foco al primer error).
 
 ## Qué es simulado o ilustrativo (importante)
@@ -58,10 +58,10 @@ y las postales impresas. La landing las continúa: **lámina de guía de campo +
 - Estados "En preparación" y "Próxima" y el filtrado son maquetas de comportamiento.
 
 ## Supuestos a confirmar
-1. Que las dos postales impresas sirvan como imagen pública (derechos propios del proyecto; recuerda la nota de la guía de estilo sobre el arte generado con IA y el estado de su derecho de autor). **Además:** las postales impresas dicen hoy «CC0» para la ilustración, lo que choca con el marco de derechos nuevo (núcleo protegido); hay que decidirlo.
+1. Que las dos postales impresas sirvan como imagen pública (derechos propios del proyecto; recuerda la nota de la guía de estilo sobre el arte generado con IA y el estado de su derecho de autor).
 2. Que el correo del reverso sea el de contacto público.
 3. Que la tigrilla quede como "En preparación" y sin imagen hasta que haya ilustración aprobada.
-4. Que el texto de derechos (sección 07 y notas de las fichas) se revise legalmente antes de publicar, y que se decida la licencia del relato (CC BY 4.0 o CC0).
+4. Que el texto de derechos (sección 07 y notas de las fichas) se revise legalmente antes de publicar. La licencia del relato ya está decidida: CC BY 4.0.
 5. Que el texto opcional que nombra los estereotipos (ver el borrador) quede fuera salvo que Darío lo pida: no aparece en la landing.
 
 ## Estructura y reconstrucción

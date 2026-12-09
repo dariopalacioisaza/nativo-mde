@@ -19,7 +19,7 @@ Nada de esto está publicado ni desplegado.
 4. **Mapa** — esquema de los diez municipios del valle de Aburrá (Barbosa, Girardota, Copacabana, Bello, Medellín, Envigado, Itagüí, Sabaneta, La Estrella, Caldas). Marcadores de las especies activadas, zona generalizada de la tigrilla, hueco de «Próxima especie» y leyenda de estados.
 5. **Ficha de especie** — se abre al tocar un marcador o una tarjeta de la galería. En escritorio es un panel al lado del mapa; en móvil, una hoja inferior.
 6. **Galería de piezas** — barranquero andino, titiribí pechirrojo, tigrilla lanuda andina (en preparación) y el hueco de la próxima especie.
-7. **Derechos de uso** — en llano: núcleo protegido (identidad, nombres, ilustraciones) y relato libre; licencia del relato por decidir (CC BY 4.0 o CC0) **[DECISIÓN DE DARÍO]**.
+7. **Derechos de uso** — en llano: núcleo protegido (identidad, nombres, ilustraciones) y relato libre; el relato tiene licencia CC BY 4.0: quien lo use cita a Nativo MDE (decidido el 2026-12-09).
 8. **Contacto** — formulario simple (nombre, correo, mensaje) y pie de página.
 
 Las notas numeradas en gris, al lado de cada bloque (en móvil, debajo), explican las interacciones.

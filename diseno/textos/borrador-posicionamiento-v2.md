@@ -1,7 +1,7 @@
 # Nativo MDE · borrador de textos v2 (nuevo posicionamiento)
 
 Borrador de textos · 2026-12-09 · **sin publicar** · español neutro con tú · sin cifras inventadas.
-Lo que está entre `[DECISIÓN DE DARÍO]` está abierto y no debe darse por resuelto. Nada de lo legal aquí es una conclusión: es lenguaje llano para decidir y luego revisar con una persona abogada.
+**Actualización 2026-12-09 (decisiones de Darío):** la licencia del relato es **CC BY 4.0** (quien use las fichas cita a Nativo MDE); las postales impresas con CC0 se quedan como están (primeras pruebas), sin texto de transición; el titular del núcleo protegido es Nativo MDE. Lo que sigue abierto está en «Pendientes», al final. Nada de lo legal aquí es una conclusión: es lenguaje llano, pendiente de revisión legal.
 
 ## Posicionamiento en una línea
 Nativo MDE no es un proyecto de ilustración ni un catálogo de especies: es un proyecto para **posicionar a Medellín y el valle de Aburrá y anclar sus símbolos**. Tesis: al pensar en Medellín el mundo debería pensar en la biodiversidad de este rincón del planeta; la fauna y la flora del valle son los símbolos de la ciudad y el mundo debería encontrar aquí símbolos que quiera hacer suyos.
@@ -84,13 +84,13 @@ Marca paraguas con licencias flexibles. **Protegido (el núcleo):** identidad vi
 - Sello de la nota: CC0
 
 **Después**
-- Barranquero y Titiribí: Derechos: el nombre y la ilustración de este símbolo son de Nativo MDE; si quieres usarlos, escríbenos. El texto de esta ficha es de uso libre [licencia por decidir · **DECISIÓN DE DARÍO**].
-- Tigrilla: Cuando la pieza esté lista, su ilustración tendrá los mismos derechos que las demás: protegida, con una ficha de uso libre [licencia por decidir · **DECISIÓN DE DARÍO**].
-- Próxima especie: Cuando exista, su símbolo tendrá el mismo trato de derechos que los demás: ilustración protegida, ficha de uso libre.
+- Barranquero y Titiribí: Derechos: el nombre y la ilustración de este símbolo son de Nativo MDE; si quieres usarlos, escríbenos. El texto de esta ficha tiene licencia CC BY 4.0: si lo usas, cita a Nativo MDE.
+- Tigrilla: Cuando la pieza esté lista, su ilustración tendrá los mismos derechos que las demás: protegida, y su ficha con licencia CC BY 4.0 (si la usas, cita a Nativo MDE).
+- Próxima especie: Cuando exista, su símbolo tendrá el mismo trato de derechos que los demás: ilustración protegida, ficha con licencia CC BY 4.0 (si la usas, cita a Nativo MDE).
 - Sello de la nota: © (en lugar de CC0)
 - Datos, «Dónde», aviso de especie amenazada y nombres científicos: **sin cambio** (son los textos aprobados del reverso de las postales).
 
-**Por qué:** cada ficha repite el marco de derechos en dos frases (qué es de Nativo MDE y qué es libre), sin afirmar una licencia que aún no se eligió.
+**Por qué:** cada ficha repite el marco de derechos en dos frases: qué es de Nativo MDE y qué se puede usar del relato, con la condición de citar a Nativo MDE (CC BY 4.0).
 
 ## 6. Galería
 
@@ -119,11 +119,11 @@ Marca paraguas con licencias flexibles. **Protegido (el núcleo):** identidad vi
 - Tres puntos:
   1. **Protegido: el núcleo.** La identidad visual, los nombres y el diseño de los símbolos, es decir, las ilustraciones. Para copiarlos, modificarlos o usarlos con fines comerciales, escríbenos y lo conversamos.
   2. **Libre: el relato.** Las fichas, los datos científicos y las historias de cada especie están hechos para circular: cópialos, compártelos y úsalos en tu clase, tu medio o tu proyecto.
-  3. **Cómo usar el relato.** Las condiciones exactas dependen de la licencia que se elija para el relato (ver abajo). Mientras tanto, si dudas, escríbenos.
-- Recuadro de decisión: ver «Decisiones abiertas».
-- Texto legal (borrador): Esta explicación es un borrador en lenguaje llano: no es asesoría legal ni el texto de ninguna licencia, y está pendiente de revisión legal. Textos completos de las dos opciones: CC BY 4.0 · CC0 1.0 (enlaces a Creative Commons).
+  3. **Cómo usar el relato.** El relato tiene licencia CC BY 4.0: cópialo, adáptalo y úsalo, incluso con fines comerciales, citando a Nativo MDE.
+- Recuadro de decisión: **eliminado** (la licencia del relato ya está decidida).
+- Texto legal (borrador): Esta explicación es un borrador en lenguaje llano: no es asesoría legal ni el texto de ninguna licencia, y está pendiente de revisión legal. Texto completo de la licencia del relato: CC BY 4.0 de Creative Commons (único enlace externo de la sección).
 
-**Por qué:** dice con claridad qué es de Nativo MDE y qué es de todos, sin prometer dominio público, y deja la licencia del relato como decisión explícita en vez de esconderla.
+**Por qué:** dice con claridad qué es de Nativo MDE y qué se puede usar, sin prometer dominio público; ahora nombra la licencia elegida (CC BY 4.0) y su única condición: citar a Nativo MDE.
 
 ## 8. Contacto
 
@@ -144,36 +144,23 @@ Marca paraguas con licencias flexibles. **Protegido (el núcleo):** identidad vi
 - Descripción: Especies nativas de Medellín y el valle de Aburrá convertidas en piezas ilustradas con licencia CC0: postales de 10 × 15 cm y, más adelante, estampitas y otros formatos.
 
 **Después**
-- Footer: Posicionamos a Medellín por lo que vive en ella: los símbolos naturales del valle de Aburrá. · [©] Identidad e ilustraciones protegidas · fichas de uso libre. · Enlace «Derechos»
+- Footer: Posicionamos a Medellín por lo que vive en ella: los símbolos naturales del valle de Aburrá. · [©] Identidad e ilustraciones protegidas · fichas CC BY 4.0: cita a Nativo MDE. · Enlace «Derechos»
 - Título: Nativo MDE · Los símbolos naturales de Medellín y el valle de Aburrá
-- Descripción: Nativo MDE posiciona a Medellín por lo que vive en ella: la fauna y la flora del valle de Aburrá como símbolos de la ciudad. Fichas de uso libre; identidad e ilustraciones protegidas.
+- Descripción: Nativo MDE posiciona a Medellín por lo que vive en ella: la fauna y la flora del valle de Aburrá como símbolos de la ciudad. Fichas con licencia CC BY 4.0 (cita a Nativo MDE); identidad e ilustraciones protegidas.
 
 **Por qué:** el título y la descripción son lo primero que ve el mundo en buscadores y redes: deben vender la tesis, no el formato ni la licencia.
 
 ---
 
-## Decisiones abiertas
+## Decisiones de Darío (2026-12-09)
 
-### [DECISIÓN DE DARÍO] 1. Licencia del relato (fichas, ciencia, historias)
-- **Opción A · CC BY 4.0.** Cualquiera puede copiar, adaptar y usar el relato, incluso con fines comerciales, citando a Nativo MDE. *Contrapartida:* exige atribución, pero deja crédito y rastro de dónde circula.
-- **Opción B · CC0.** Sin condiciones ni atribución. *Contrapartida:* máxima circulación, pero nadie queda obligado a citar a Nativo MDE.
-- Mientras no se decida, los textos dicen «uso libre» sin nombrar la licencia y la ficha lo marca como pendiente.
+1. **Licencia del relato = CC BY 4.0.** Quien use las fichas debe citar a Nativo MDE. Aplicado en las notas de las fichas, en el punto 3 «Cómo usar el relato», el footer, la meta descripción y la sección Derechos (se quitó el recuadro de decisión y el enlace a CC0). Se mantiene el aviso en lenguaje llano «no es asesoría legal».
+2. **Postales impresas con CC0: se quedan como están (primeras pruebas).** Sin texto de transición en ninguna parte. La nota interna del prototipo sobre este choque se quitó. **Resuelto.**
+3. **Titular del núcleo protegido (identidad visual, nombres, diseño de los símbolos): Nativo MDE.** Se mantiene «de Nativo MDE».
 
-### [DECISIÓN DE DARÍO] 2. Las postales impresas dicen «CC0» (conflicto)
-El reverso de las postales ya impresas dice hoy que la ilustración es CC0. Eso **choca** con el marco nuevo, en el que las ilustraciones son parte del núcleo protegido. Hay que decidir cómo se resuelve (por ejemplo, qué se hace con lo ya impreso y repartido y qué dirá el reverso de las siguientes tiradas). No tengo base para afirmar qué efecto legal tiene lo ya impreso: eso es para una persona abogada. En el prototipo esto aparece como «nota interna, no va en la web pública».
+## Pendientes (siguen abiertos)
 
-### [DECISIÓN DE DARÍO] 3. Revisión legal
-El texto de derechos (sección 7 y notas de las fichas) es lenguaje llano para decidir, no asesoría legal. Falta definir cómo se protege el núcleo (marca, derechos de autor, términos de uso) y revisarlo antes de publicar.
-
-### [DECISIÓN DE DARÍO] 4. Línea opcional que nombra los estereotipos
-Por defecto **no aparece** en ninguna parte de la landing ni de los wireframes. Si quieres una línea que los nombre, esta es la propuesta (úsala como cita o frase de apoyo en «Qué buscamos»):
-
-> **[OPCIONAL]** «Que al pensar en Medellín el mundo piense en un titiribí y no en la arepa, la chiva o Pablo Escobar.»
-
-Riesgo: nombrar lo que se quiere sustituir lo mantiene presente y pone esos nombres en la página del proyecto (y en su descripción en buscadores si se copia). La recomendación es dejarla fuera; si la usas, no la pongas en título, descripción ni titular.
-
-### Otras cosas por confirmar
-- «Fichas: Abiertas» en el hero y «Compartir con rigor… relato libre para circular» valen con A o con B, pero dejan de ser ciertas si se decide proteger también las fichas.
-- Quién es titular de los derechos del núcleo («Nativo MDE»: ¿persona natural, empresa, marca registrada?). Los textos dicen «de Nativo MDE» y no más.
-- Que las postales impresas sirvan como imagen pública y el estatus del arte generado con IA (nota de la guía de estilo v0): sigue abierto, sin cambios.
-- «Renacimiento» y «naturaleza urbana» se mencionan como fortalezas de la ciudad sin cifras ni datos; si quieres respaldarlas con datos, hay que aportarlos.
+- **Línea opcional que nombra los estereotipos.** No aparece en la landing ni en los wireframes. Propuesta si Darío la quiere: **[OPCIONAL]** «Que al pensar en Medellín el mundo piense en un titiribí y no en la arepa, la chiva o Pablo Escobar.» Riesgo: mantiene presente lo que se quiere sustituir. Recomendación: dejarla fuera.
+- **Revisión legal de cómo se protege el núcleo** (marca, derechos de autor, términos de uso) antes de publicar. El texto de derechos es lenguaje llano, no asesoría.
+- **Datos para respaldar «renacimiento» y «naturaleza urbana»**: hoy se mencionan como fortalezas de la ciudad sin cifras; si se quieren respaldar, hay que aportarlos.
+- **Si las postales impresas pueden usarse como imagen pública** (y el estatus del arte generado con IA que señala la guía de estilo v0).

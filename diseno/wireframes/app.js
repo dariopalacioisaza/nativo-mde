@@ -9,7 +9,7 @@
       estado: "Creado",
       estadoClase: "",
       ilustracion: "Postal 10 × 15 cm",
-      nota: "Derechos: el nombre y la ilustración de este símbolo son de Nativo MDE; si quieres usarlos, escríbenos. El texto de esta ficha es de uso libre [licencia por decidir · DECISIÓN DE DARÍO]."
+      nota: "Derechos: el nombre y la ilustración de este símbolo son de Nativo MDE; si quieres usarlos, escríbenos. El texto de esta ficha tiene licencia CC BY 4.0: si lo usas, cita a Nativo MDE."
     },
     titiribi: {
       comun: "Titiribí pechirrojo",
@@ -19,7 +19,7 @@
       estado: "Creado",
       estadoClase: "",
       ilustracion: "Postal 10 × 15 cm",
-      nota: "Derechos: el nombre y la ilustración de este símbolo son de Nativo MDE; si quieres usarlos, escríbenos. El texto de esta ficha es de uso libre [licencia por decidir · DECISIÓN DE DARÍO]."
+      nota: "Derechos: el nombre y la ilustración de este símbolo son de Nativo MDE; si quieres usarlos, escríbenos. El texto de esta ficha tiene licencia CC BY 4.0: si lo usas, cita a Nativo MDE."
     },
     tigrilla: {
       comun: "Tigrilla lanuda andina",
@@ -29,7 +29,7 @@
       estado: "En preparación",
       estadoClase: "estado--prep",
       ilustracion: "En preparación",
-      nota: "Especie amenazada: en el mapa aparece solo como zona generalizada, nunca con un punto exacto. Cuando la pieza esté lista, su ilustración tendrá los mismos derechos que las demás: protegida, con ficha de uso libre [DECISIÓN DE DARÍO]."
+      nota: "Especie amenazada: en el mapa aparece solo como zona generalizada, nunca con un punto exacto. Cuando la pieza esté lista, su ilustración tendrá los mismos derechos que las demás: protegida, y su ficha con licencia CC BY 4.0 (si la usas, cita a Nativo MDE)."
     },
     proxima: {
       comun: "Próxima especie",
