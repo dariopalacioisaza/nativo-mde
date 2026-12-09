@@ -1,0 +1,36 @@
+{
+  "id": "tigrilla",
+  "pieza": 3,
+  "nombreComun": "Tigrilla lanuda andina",
+  "nombreCientifico": "Leopardus pardinoides",
+  "estado": "en preparación",
+  "producto": "Postal 10 × 15 cm",
+  "detalle": "En diseño",
+  "descripcion": "Felino pequeño de los bosques de niebla andinos, sobre todo entre 2.000 y 3.000 m. Es nocturna y solitaria; casi no se ve. En Colombia figura como vulnerable bajo el nombre Leopardus tigrinus, y CITES la incluye en el Apéndice I, también con ese nombre.",
+  "ilustracion": "/especies/tigrilla-concepto.webp",
+  "ilustracionAlt": "Ruta de concepto de la tigrilla lanuda andina en una rama, de noche, sobre el valle. Todavía no es la postal.",
+  "leyendaIlustracion": "Ruta de concepto. Todavía no es la postal.",
+  "color": "#9C6B43",
+  "licenciaNota": "La pieza sigue en preparación: esta imagen es una ruta de concepto, todavía no es la postal. Cuando esté lista, la ilustración se publicará con licencia CC0.",
+  "sensible": true,
+  "mapa": {
+    "tipo": "zona",
+    "aviso": "Esta zona es amplia y rayada a propósito. Cubre laderas boscosas del oriente y del sur de Envigado y de Medellín, sin marcar veredas ni cámaras. No es una invitación a buscarla.",
+    "poligono": [
+      [6.1808, -75.582],
+      [6.1894, -75.5522],
+      [6.3083, -75.5509],
+      [6.3046, -75.5023],
+      [6.238, -75.4668],
+      [6.2189, -75.4809],
+      [6.1543, -75.4696],
+      [6.1454, -75.5083],
+      [6.1282, -75.5146],
+      [6.1231, -75.5314],
+      [6.1003, -75.5464],
+      [6.0944, -75.5743],
+      [6.104, -75.582],
+      [6.1808, -75.582]
+    ]
+  }
+}

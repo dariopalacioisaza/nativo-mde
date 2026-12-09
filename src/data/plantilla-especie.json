@@ -1,0 +1,27 @@
+{
+  "id": "REEMPLAZAR-id-corto",
+  "pieza": 4,
+  "nombreComun": "REEMPLAZAR",
+  "nombreCientifico": "Genus species",
+  "estado": "en preparación",
+  "producto": "Postal 10 × 15 cm",
+  "detalle": "",
+  "descripcion": "Dos o tres líneas con datos que ya estén en la ficha científica. No inventes medidas ni lugares.",
+  "ilustracion": "/especies/mi-especie.webp",
+  "ilustracionAlt": "Describe la ilustración.",
+  "leyendaIlustracion": "Postal, frente",
+  "reverso": "",
+  "reversoAlt": "",
+  "color": "#4A6B2A",
+  "licenciaNota": "Esta ilustración se publica con licencia CC0: puedes usarla, copiarla, modificarla e incluso usarla comercialmente, sin pedir permiso ni atribuir.",
+  "sensible": false,
+  "mapa": {
+    "tipo": "puntos",
+    "aviso": "Cada punto es el centro de una zona amplia, no un sitio exacto.",
+    "fuente": "Escribe la fuente, por ejemplo GBIF.",
+    "cita": "Cita completa y fecha de consulta.",
+    "puntos": [
+      { "lat": 6.25, "lng": -75.57, "municipio": "Medellín" }
+    ]
+  }
+}

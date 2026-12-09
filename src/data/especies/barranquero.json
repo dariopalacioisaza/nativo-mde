@@ -1,0 +1,30 @@
+{
+  "id": "barranquero",
+  "pieza": 1,
+  "nombreComun": "Barranquero andino",
+  "nombreCientifico": "Momotus aequatorialis",
+  "estado": "creado",
+  "producto": "Postal 10 × 15 cm",
+  "detalle": "30 copias impresas",
+  "descripcion": "Mide de 46 a 48 cm, con el vientre verde y una mancha negra en el centro del pecho. La cola termina en dos raquetas y la mueve como un péndulo. En el valle vive en bordes de bosque, junto a quebradas, parques y cerros, y anida en un túnel que excava en un barranco.",
+  "ilustracion": "/especies/barranquero-frente.webp",
+  "ilustracionAlt": "Frente de la postal del barranquero andino: el ave sobre una rama, con un pueblo del valle al fondo.",
+  "leyendaIlustracion": "Postal impresa, frente",
+  "reverso": "/especies/barranquero-reverso.webp",
+  "reversoAlt": "Reverso de la postal del barranquero andino, con la ubicación y tres datos.",
+  "color": "#4A6B2A",
+  "licenciaNota": "Esta ilustración se publica con licencia CC0: puedes usarla, copiarla, modificarla e incluso usarla comercialmente, sin pedir permiso ni atribuir.",
+  "mapa": {
+    "tipo": "puntos",
+    "aviso": "Cada punto es el centro de una zona de unos 5 km, armada con registros públicos de GBIF (7 de diciembre de 2026) y redondeada. No es el sitio exacto de un ave.",
+    "fuente": "GBIF",
+    "cita": "GBIF.org, consulta del 7 de diciembre de 2026. Celdas de 0,05° que tocan los diez municipios. Momotus aequatorialis, taxonKey 2475311. El punto publicado es el centro de la celda. https://www.gbif.org/species/2475311",
+    "puntos": [
+      { "lat": 6.125, "lng": -75.625, "municipio": "La Estrella" },
+      { "lat": 6.175, "lng": -75.575, "municipio": "Envigado" },
+      { "lat": 6.025, "lng": -75.575, "municipio": "Caldas" },
+      { "lat": 6.275, "lng": -75.525, "municipio": "Medellín" },
+      { "lat": 6.325, "lng": -75.675, "municipio": "Medellín" }
+    ]
+  }
+}

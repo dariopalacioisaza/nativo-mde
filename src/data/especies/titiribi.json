@@ -1,0 +1,30 @@
+{
+  "id": "titiribi",
+  "pieza": 2,
+  "nombreComun": "Titiribí pechirrojo",
+  "nombreCientifico": "Pyrocephalus rubinus",
+  "estado": "creado",
+  "producto": "Postal 10 × 15 cm",
+  "detalle": "30 copias impresas",
+  "descripcion": "Mide 13 a 14 cm. Solo el macho es rojo; la hembra es gris parda con el vientre color durazno. En Medellín se ve todo el año en parques, jardines y cerros, como el Jardín Botánico, el Nutibara, El Volador y La Asomadera.",
+  "ilustracion": "/especies/titiribi-frente.webp",
+  "ilustracionAlt": "Frente de la postal del titiribí pechirrojo: el macho rojo sobre una rama, con la ciudad al fondo.",
+  "leyendaIlustracion": "Postal impresa, frente",
+  "reverso": "/especies/titiribi-reverso.webp",
+  "reversoAlt": "Reverso de la postal del titiribí pechirrojo, con la ubicación y tres datos.",
+  "color": "#C12716",
+  "licenciaNota": "Esta ilustración se publica con licencia CC0: puedes usarla, copiarla, modificarla e incluso usarla comercialmente, sin pedir permiso ni atribuir.",
+  "mapa": {
+    "tipo": "puntos",
+    "aviso": "Cada punto es el centro de una zona de unos 5 km, armada con registros públicos de GBIF (7 de diciembre de 2026) y redondeada. No es el sitio exacto de un ave.",
+    "fuente": "GBIF",
+    "cita": "GBIF.org, consulta del 7 de diciembre de 2026. Celdas de 0,05° que tocan los diez municipios. Pyrocephalus rubinus, taxonKey 2483647. El punto publicado es el centro de la celda. https://www.gbif.org/species/2483647",
+    "puntos": [
+      { "lat": 6.275, "lng": -75.575, "municipio": "Medellín" },
+      { "lat": 6.225, "lng": -75.575, "municipio": "Medellín" },
+      { "lat": 6.175, "lng": -75.625, "municipio": "Itagüí" },
+      { "lat": 6.325, "lng": -75.525, "municipio": "Copacabana" },
+      { "lat": 6.475, "lng": -75.325, "municipio": "Barbosa" }
+    ]
+  }
+}
