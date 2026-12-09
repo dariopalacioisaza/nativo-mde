@@ -7,3 +7,5 @@ Qué sí está resuelto: filtros del mapa, tigrilla solo como zona generalizada,
 Qué es simulado aquí y NO se debe copiar tal cual: el mapa es esquemático (el sitio de la raíz ya usa los límites reales de OpenStreetMap), los números de pieza van como «N.º [—]» (los reales son barranquero N.º 1, titiribí N.º 2, tigrilla N.º 3) y el formulario no envía nada (el contacto es solo el correo nativomde@atomika.co).
 
 Capturas: `landing-desktop.png`, `landing-movil.png`, `ficha-desktop.png`, `ficha-movil.png`. Para verla, abre `alta-fidelidad/index.html` en el navegador.
+
+`wireframes/` son los wireframes v1 en baja fidelidad (desktop y móvil) de Prototipos IM: el orden de las 8 secciones y la ficha abierta. Abre `wireframes/index.html` o mira los PNG.

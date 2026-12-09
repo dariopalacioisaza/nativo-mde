@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nativo MDE — Wireframe de landing (baja fidelidad)</title>
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="sello-wf">Wireframe de baja fidelidad · Nativo MDE · No publicado</div>
+
+  <header class="cabecera" id="cabecera">
+    <div class="wrap cabecera-inner">
+      <a class="logo" href="#inicio">
+        <span class="logo-marca">NATIVO MDE</span>
+        <span class="logo-sub">Valle de Aburrá</span>
+      </a>
+      <button class="btn-menu" type="button" id="btn-menu" aria-expanded="false" aria-controls="nav-principal">Menú</button>
+      <nav class="nav" id="nav-principal" aria-label="Secciones">
+        <a href="#que-es">Qué es</a>
+        <a href="#que-buscamos">Qué buscamos</a>
+        <a href="#mapa">Mapa</a>
+        <a href="#galeria">Galería</a>
+        <a href="#licencia">Licencia</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="inicio">
+    <!-- 1. Hero -->
+    <section class="hero" aria-labelledby="hero-titulo">
+      <div class="wrap hero-grid">
+        <div>
+          <p class="kicker">Medellín y el valle de Aburrá</p>
+          <h1 id="hero-titulo">Símbolos naturales ilustrados del valle</h1>
+          <p class="lead">Nativo MDE convierte especies nativas de Medellín y el valle de Aburrá en piezas ilustradas con licencia CC0. Hoy son postales de 10 × 15 cm; más adelante, estampitas y otros formatos.</p>
+          <div class="acciones">
+            <a class="btn btn-solido" href="#mapa">Ver el mapa <span class="badge badge--en-linea" title="Nota 2">2</span></a>
+            <a class="btn" href="#galeria">Ver la galería</a>
+          </div>
+        </div>
+        <figure class="postal-ph">
+          <div class="ph-img ph-img--postal" role="img" aria-label="Espacio reservado para una ilustración de postal"></div>
+          <figcaption class="ph-cap">Ilustración · postal 10 × 15 cm</figcaption>
+        </figure>
+        <aside class="notas" aria-label="Notas del wireframe, hero">
+          <h3>Notas</h3>
+          <ol start="1">
+            <li>En móvil, la navegación se pliega en el botón «Menú».</li>
+            <li>Los botones del hero te llevan a las secciones Mapa y Galería.</li>
+          </ol>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 2. Qué es -->
+    <section class="seccion" id="que-es" aria-labelledby="tit-que-es">
+      <div class="wrap seccion-grid">
+        <div>
+          <p class="kicker">El proyecto</p>
+          <h2 id="tit-que-es">Qué es Nativo MDE</h2>
+          <div class="texto">
+            <p>Nativo MDE es un proyecto de símbolos naturales ilustrados de Medellín y el valle de Aburrá. Cada pieza parte de una especie nativa, se ilustra y se publica con licencia CC0, para que puedas usarla con libertad.</p>
+            <p>El formato con el que empezamos es la postal de 10 × 15 cm. Con el tiempo se sumarán estampitas y otros productos, siempre con la misma licencia abierta.</p>
+          </div>
+          <div class="proceso" aria-label="De la especie a la pieza">
+            <div class="proceso-paso">
+              <h3>Especie nativa</h3>
+              <p>Fauna o flora del valle, identificada con rigor.</p>
+            </div>
+            <div class="proceso-flecha" aria-hidden="true">→</div>
+            <div class="proceso-paso">
+              <h3>Ilustración</h3>
+              <p>Un símbolo dibujado a partir de esa especie.</p>
+            </div>
+            <div class="proceso-flecha" aria-hidden="true">→</div>
+            <div class="proceso-paso">
+              <h3>Pieza CC0</h3>
+              <p>Postal 10 × 15 cm, libre para reutilizar.</p>
+            </div>
+          </div>
+        </div>
+        <aside class="notas">
+          <h3>Notas</h3>
+          <ol start="3">
+            <li>Este bloque explica el proyecto; no anticipa precios, fechas de lanzamiento ni una tienda.</li>
+          </ol>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 3. Qué buscamos -->
+    <section class="seccion" id="que-buscamos" aria-labelledby="tit-buscamos">
+      <div class="wrap seccion-grid">
+        <div>
+          <p class="kicker">El propósito</p>
+          <h2 id="tit-buscamos">Qué buscamos</h2>
+          <p class="lead">Queremos que veas y quieras la fauna y la flora nativa del valle, con símbolos abiertos, reutilizables y validados científicamente.</p>
+          <div class="pilares">
+            <article class="pilar">
+              <span class="num">1</span>
+              <h3>Abiertos</h3>
+              <p>Cada ilustración se publica con licencia CC0: el símbolo queda en dominio público.</p>
+            </article>
+            <article class="pilar">
+              <span class="num">2</span>
+              <h3>Reutilizables</h3>
+              <p>Puedes copiarlo, modificarlo y usarlo, incluso con fines comerciales, sin pedir permiso.</p>
+            </article>
+            <article class="pilar">
+              <span class="num">3</span>
+              <h3>Validados científicamente</h3>
+              <p>Cada especie se nombra con su nombre común y científico, y se trata con rigor.</p>
+            </article>
+          </div>
+        </div>
+        <aside class="notas">
+          <h3>Notas</h3>
+          <ol start="4">
+            <li>Estos tres pilares retoman el propósito del proyecto; no inventan un sello o un comité externo.</li>
+          </ol>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 4. Mapa + 5. Ficha -->
+    <section class="seccion" id="mapa" aria-labelledby="tit-mapa">
+      <div class="wrap seccion-grid">
+        <div>
+          <p class="kicker">Valle de Aburrá · diez municipios</p>
+          <h2 id="tit-mapa">Mapa de especies activadas <span class="badge" title="Nota 5">5</span></h2>
+          <p class="lead mapa-intro">Toca un marcador para abrir la ficha de la especie. El mapa es esquemático y la posición de los marcadores es ilustrativa: no señala un avistamiento ni un punto exacto.</p>
+
+          <div class="mapa-layout" id="mapa-layout">
+            <div class="mapa-marco">
+              <div class="mapa-toolbar">
+                <p>Esquema de los diez municipios, de norte a sur. No son límites geográficos exactos.</p>
+                <div class="norte" aria-hidden="true">
+                  <span class="norte-flecha">▲</span>
+                  <span>N</span>
+                </div>
+              </div>
+
+              <svg class="esquema" viewBox="0 0 540 760" role="img" aria-labelledby="mapa-titulo mapa-desc">
+                <title id="mapa-titulo">Mapa esquemático del valle de Aburrá</title>
+                <desc id="mapa-desc">Diez municipios en disposición norte-sur. Dos marcadores de especies creadas con posición ilustrativa, una zona generalizada para la tigrilla lanuda andina y un hueco para la próxima especie.</desc>
+                <defs>
+                  <pattern id="hatch-zona" patternUnits="userSpaceOnUse" width="8" height="8">
+                    <path d="M0,8 L8,0" stroke="#7a7a7a" stroke-width="1.2"/>
+                  </pattern>
+                </defs>
+
+                <!-- Conectores -->
+                <line class="conector" x1="220" y1="64" x2="235" y2="88"/>
+                <line class="conector" x1="210" y1="136" x2="170" y2="160"/>
+                <line class="conector" x1="235" y1="136" x2="210" y2="232"/>
+                <line class="conector" x1="147" y1="208" x2="180" y2="232"/>
+                <line class="conector" x1="210" y1="284" x2="205" y2="308"/>
+                <line class="conector" x1="140" y1="408" x2="120" y2="432"/>
+                <line class="conector" x1="280" y1="408" x2="300" y2="432"/>
+                <line class="conector" x1="120" y1="480" x2="112" y2="504"/>
+                <line class="conector" x1="300" y1="480" x2="300" y2="504"/>
+                <line class="conector" x1="112" y1="552" x2="180" y2="576"/>
+                <line class="conector" x1="300" y1="552" x2="230" y2="576"/>
+
+                <!-- Municipios (norte → sur) -->
+                <rect class="muni" x="145" y="16" width="150" height="48" rx="2"/>
+                <text class="muni-txt" x="220" y="40">Barbosa</text>
+
+                <rect class="muni" x="155" y="88" width="160" height="48" rx="2"/>
+                <text class="muni-txt" x="235" y="112">Girardota</text>
+
+                <rect class="muni" x="70" y="160" width="155" height="48" rx="2"/>
+                <text class="muni-txt" x="147" y="184">Copacabana</text>
+
+                <rect class="muni" x="115" y="232" width="190" height="52" rx="2"/>
+                <text class="muni-txt" x="210" y="258">Bello</text>
+
+                <rect class="muni" x="70" y="308" width="270" height="100" rx="2"/>
+                <text class="muni-txt" x="245" y="358">Medellín</text>
+
+                <rect class="muni" x="48" y="432" width="145" height="48" rx="2"/>
+                <text class="muni-txt" x="120" y="456">Itagüí</text>
+
+                <rect class="muni" x="228" y="432" width="145" height="48" rx="2"/>
+                <text class="muni-txt" x="300" y="456">Envigado</text>
+
+                <rect class="muni" x="40" y="504" width="145" height="48" rx="2"/>
+                <text class="muni-txt" x="112" y="528">La Estrella</text>
+
+                <rect class="muni" x="228" y="504" width="145" height="48" rx="2"/>
+                <text class="muni-txt" x="300" y="528">Sabaneta</text>
+
+                <rect class="muni" x="115" y="576" width="180" height="52" rx="2"/>
+                <text class="muni-txt" x="205" y="602">Caldas</text>
+
+                <!-- Zona generalizada: tigrilla (especie amenazada). Nunca un punto exacto. -->
+                <ellipse class="zona-tigrilla" cx="430" cy="290" rx="58" ry="120" data-especie="tigrilla" tabindex="0" role="button" aria-label="Tigrilla lanuda andina, en preparación. Zona generalizada, especie amenazada. Abrir ficha."/>
+                <text class="zona-txt" x="430" y="268">Zona generalizada</text>
+                <text class="zona-txt" x="430" y="284">Tigrilla lanuda</text>
+                <text class="zona-txt" x="430" y="300">andina</text>
+                <text class="zona-txt" x="430" y="316">sin punto exacto</text>
+
+                <!-- Marcador: barranquero (posición ilustrativa) -->
+                <g class="marcador" data-especie="barranquero" tabindex="0" role="button" aria-label="Barranquero andino, creado. Posición ilustrativa. Abrir ficha.">
+                  <circle class="pin-halo" cx="138" cy="392" r="14"/>
+                  <circle class="pin" cx="138" cy="392" r="8"/>
+                  <text class="marcador-label" x="138" y="336" text-anchor="middle">Barranquero andino</text>
+                  <text class="marcador-sub" x="138" y="350" text-anchor="middle">posición ilustrativa</text>
+                </g>
+
+                <!-- Marcador: titiribí (posición ilustrativa), en el margen derecho para no tapar nombres -->
+                <g class="marcador" data-especie="titiribi" tabindex="0" role="button" aria-label="Titiribí pechirrojo, creado. Posición ilustrativa. Abrir ficha.">
+                  <circle class="pin-halo" cx="445" cy="530" r="14"/>
+                  <circle class="pin" cx="445" cy="530" r="8"/>
+                  <text class="marcador-label" x="445" y="478" text-anchor="middle">Titiribí pechirrojo</text>
+                  <text class="marcador-sub" x="445" y="492" text-anchor="middle">posición ilustrativa</text>
+                </g>
+
+                <!-- Hueco: próxima especie (no anclado a un municipio) -->
+                <g class="marcador hueco" data-especie="proxima" tabindex="0" role="button" aria-label="Próxima especie. Hueco reservado, aún no activada.">
+                  <rect x="16" y="668" width="200" height="52" fill="#fff" stroke="#222" stroke-width="1.25" stroke-dasharray="4 3" rx="2"/>
+                  <circle class="pin-hueco" cx="40" cy="694" r="8"/>
+                  <text class="marcador-label" x="56" y="690" text-anchor="start">Próxima especie</text>
+                  <text class="marcador-sub" x="56" y="704" text-anchor="start">hueco reservado</text>
+                </g>
+              </svg>
+
+              <div class="leyenda" aria-label="Leyenda de estados">
+                <span class="leyenda-item"><span class="sim" aria-hidden="true"></span> Creado</span>
+                <span class="leyenda-item"><span class="sim sim--prep" aria-hidden="true"></span> En preparación</span>
+                <span class="leyenda-item"><span class="sim sim--prox" aria-hidden="true"></span> Próxima especie</span>
+                <span class="leyenda-item"><span class="sim sim--zona" aria-hidden="true"></span> Zona generalizada (especie amenazada)</span>
+              </div>
+
+              <div class="avisos-mapa">
+                <p class="aviso">Los dos marcadores de especies creadas tienen <strong>posición ilustrativa</strong>. No representan un lugar de avistamiento ni un punto real.</p>
+                <p class="aviso">La tigrilla lanuda andina es una especie amenazada: se muestra solo como <strong>zona generalizada</strong>, nunca con un punto exacto.</p>
+              </div>
+            </div>
+
+            <!-- 5. Ficha (panel lateral en escritorio, hoja inferior en móvil) -->
+            <aside class="ficha" id="ficha" hidden aria-live="polite">
+              <div class="ficha-asa" aria-hidden="true"></div>
+              <div class="ficha-top">
+                <div>
+                  <p class="ficha-kicker">Ficha de especie</p>
+                  <h3 id="ficha-comun"></h3>
+                  <p class="nombre-cientifico" id="ficha-cientifico"></p>
+                </div>
+                <button class="btn-cerrar" type="button" id="ficha-cerrar" aria-label="Cerrar ficha">×</button>
+              </div>
+              <div class="ficha-cuerpo">
+                <div>
+                  <div class="ph-img ph-img--postal" id="ficha-ilustracion" role="img" aria-label="Espacio reservado para la ilustración"></div>
+                  <p class="ph-cap" id="ficha-ilustracion-cap">Ilustración</p>
+                </div>
+                <dl>
+                  <dt>N.º de pieza</dt>
+                  <dd id="ficha-pieza">Pieza N.º [—]</dd>
+                  <dt>Producto</dt>
+                  <dd id="ficha-producto">Postal 10 × 15 cm</dd>
+                  <dt>Estado</dt>
+                  <dd><span class="estado" id="ficha-estado"></span></dd>
+                  <dt>Licencia</dt>
+                  <dd>CC0 · dominio público</dd>
+                </dl>
+              </div>
+              <p class="ficha-cc0" id="ficha-nota"></p>
+              <p class="ficha-nota-wf">En escritorio esta ficha es un panel al lado del mapa; en móvil, una hoja que aparece debajo, como una lámina inferior. <span class="badge">8</span></p>
+            </aside>
+          </div>
+        </div>
+        <aside class="notas">
+          <h3>Notas</h3>
+          <ol start="5">
+            <li>El mapa es esquemático: las cajas no son los límites reales de cada municipio.</li>
+            <li>Los marcadores no tienen coordenadas reales; la etiqueta «posición ilustrativa» lo deja explícito.</li>
+            <li>La tigrilla no lleva pin: solo una zona rayada y generalizada, porque es una especie amenazada.</li>
+            <li>Al tocar un marcador (o una tarjeta de la galería) se abre la ficha: panel lateral en escritorio, hoja inferior en móvil.</li>
+            <li>El recuadro punteado «Próxima especie» es un hueco reservado; no está anclado a un municipio.</li>
+          </ol>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 6. Galería -->
+    <section class="seccion" id="galeria" aria-labelledby="tit-galeria">
+      <div class="wrap seccion-grid">
+        <div>
+          <p class="kicker">Piezas</p>
+          <h2 id="tit-galeria">Galería de piezas</h2>
+          <p class="lead">Las piezas activadas hasta ahora, más el lugar reservado para la próxima especie.</p>
+
+          <div class="galeria">
+            <button class="tarjeta" type="button" data-especie="barranquero">
+              <div class="ph-img ph-img--postal" role="img" aria-hidden="true"></div>
+              <h3>Barranquero andino</h3>
+              <span class="nombre-cientifico">Momotus aequatorialis</span>
+              <div class="tarjeta-meta">
+                <span>Pieza N.º [—]</span>
+                <span>Postal 10 × 15 cm</span>
+                <span>Estado: creado</span>
+              </div>
+            </button>
+
+            <button class="tarjeta" type="button" data-especie="titiribi">
+              <div class="ph-img ph-img--postal" role="img" aria-hidden="true"></div>
+              <h3>Titiribí pechirrojo</h3>
+              <span class="nombre-cientifico">Pyrocephalus rubinus</span>
+              <div class="tarjeta-meta">
+                <span>Pieza N.º [—]</span>
+                <span>Postal 10 × 15 cm</span>
+                <span>Estado: creado</span>
+              </div>
+            </button>
+
+            <button class="tarjeta tarjeta--prep" type="button" data-especie="tigrilla">
+              <div class="ph-img ph-img--postal" role="img" aria-hidden="true"></div>
+              <h3>Tigrilla lanuda andina</h3>
+              <span class="nombre-cientifico">Leopardus pardinoides</span>
+              <div class="tarjeta-meta">
+                <span>Pieza N.º [—]</span>
+                <span>Postal 10 × 15 cm</span>
+                <span>Estado: en preparación</span>
+                <span>Especie amenazada · zona generalizada</span>
+              </div>
+            </button>
+
+            <div class="tarjeta tarjeta--prox" aria-label="Próxima especie, aún no activada">
+              <div class="ph-img ph-img--postal" role="img" aria-hidden="true"></div>
+              <h3>Próxima especie</h3>
+              <span class="nombre-cientifico">Aún no activada</span>
+              <div class="tarjeta-meta">
+                <span>Pieza N.º [—]</span>
+                <span>Hueco reservado en la galería</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <aside class="notas">
+          <h3>Notas</h3>
+          <ol start="10">
+            <li>El número de pieza aparece como «Pieza N.º [—]» hasta tener la numeración real. No se inventan cifras.</li>
+            <li>Tocar una tarjeta de especie abre la misma ficha que el marcador del mapa. La tarjeta «Próxima especie» no se abre.</li>
+          </ol>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 7. Licencia -->
+    <section class="seccion" id="licencia" aria-labelledby="tit-licencia">
+      <div class="wrap seccion-grid">
+        <div>
+          <p class="kicker">Uso libre</p>
+          <h2 id="tit-licencia">Licencia CC0, en llano</h2>
+          <div class="cc0-caja">
+            <p>Todas las ilustraciones de Nativo MDE se publican bajo licencia CC0 (dominio público). En términos sencillos: <strong>puedes usarlas, copiarlas, modificarlas e incluso usarlas comercialmente, sin pedir permiso ni atribuir</strong>.</p>
+            <ul class="cc0-lista">
+              <li>Puedes usarlas</li>
+              <li>Puedes copiarlas</li>
+              <li>Puedes modificarlas</li>
+              <li>Puedes usarlas comercialmente</li>
+              <li>No hace falta pedir permiso</li>
+              <li>No hace falta atribuir la autoría</li>
+            </ul>
+          </div>
+        </div>
+        <aside class="notas">
+          <h3>Notas</h3>
+          <ol start="12">
+            <li>Texto explicativo en llano, no es el texto legal completo de CC0. La licencia cubre la ilustración.</li>
+          </ol>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 8. Contacto -->
+    <section class="seccion" id="contacto" aria-labelledby="tit-contacto">
+      <div class="wrap seccion-grid">
+        <div>
+          <p class="kicker">Escribirnos</p>
+          <h2 id="tit-contacto">Contacto</h2>
+          <p class="lead">Si quieres escribirnos, deja tu nombre, tu correo y un mensaje. Te leemos.</p>
+          <form class="formulario" id="form-contacto" action="#" method="post">
+            <div class="campo">
+              <label for="campo-nombre">Nombre</label>
+              <input id="campo-nombre" name="nombre" type="text" autocomplete="name">
+            </div>
+            <div class="campo">
+              <label for="campo-correo">Correo</label>
+              <input id="campo-correo" name="correo" type="email" autocomplete="email">
+            </div>
+            <div class="campo">
+              <label for="campo-mensaje">Mensaje</label>
+              <textarea id="campo-mensaje" name="mensaje" rows="5"></textarea>
+            </div>
+            <div class="acciones">
+              <button class="btn btn-solido" type="submit">Enviar mensaje <span class="badge badge--en-linea">13</span></button>
+            </div>
+            <p class="form-aviso" id="form-aviso" role="status">Simulado: este wireframe no envía ni guarda mensajes.</p>
+          </form>
+        </div>
+        <aside class="notas">
+          <h3>Notas</h3>
+          <ol start="13">
+            <li>El formulario está simulado: no envía, no guarda y no se conecta a ningún servicio.</li>
+          </ol>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="wrap pie-inner">
+      <p><strong>Nativo MDE</strong> · Símbolos naturales ilustrados de Medellín y el valle de Aburrá</p>
+      <p>Wireframe de baja fidelidad · 6 dic 2026 · No publicado</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
